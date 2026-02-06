@@ -1,0 +1,80 @@
+/* Window Background */
+window {
+    background-color: #FFFFFF;
+}
+
+/* Console Box - Blue Border */
+.console-box {
+    background-color: #2980B9;
+    padding: 3px;
+}
+
+/* Console Text Area */
+.console-view {
+    background-color: #FAFAFA;
+    color: #1E1E1E;
+    font-family: Monospace;
+    font-size: 10pt;
+    padding: 10px;
+}
+
+/* Title */
+.title-label {
+    color: #1E1E1E;
+    font-size: 16pt;
+    font-weight: bold;
+}
+
+/* Subtitle */
+.subtitle-label {
+    color: #646464;
+    font-size: 9pt;
+}
+
+/* Input Label */
+.input-label {
+    color: #1E1E1E;
+    font-size: 10pt;
+    font-weight: 500;
+}
+
+/* Input Entry Field */
+.input-entry {
+    background-color: #FFFFFF;
+    color: #1E1E1E;
+    font-size: 11pt;
+    padding: 8px 12px;
+    border: 1px solid #CCCCCC;
+}
+
+/* Validate Button */
+.validate-button {
+    background-color: #FFFFFF;
+    color: #2980B9;
+    font-weight: bold;
+    font-size: 11pt;
+    padding: 10px 20px;
+    border: 2px solid #2980B9;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* Validate Button Hover */
+.validate-button:hover {
+    background-color: #2980B9;
+    color: #FFFFFF;
+    border-color: #2980B9;
+}
+
+/* Validate Button Active/Pressed */
+.validate-button:active {
+    background-color: #1F5F8B;
+    border-color: #1F5F8B;
+}
+
+/* Logo Image */
+.logo-image {
+    padding: 5px;
+    border-radius: 8px;
+    background-color: transparent;
+}
